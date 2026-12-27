@@ -53,3 +53,4 @@ body.ism-lp-on .inner-main-content>.container.p-t-2 .listing-detail>.gallery,bod
 .ism-lp .ism-tr [data-ism-sub],.ism-lp .ism-tr [data-ism="bus"] b{font-size:15px!important}
 .ism-lp [data-ism="trains"] .ism-h{font-size:28px}
 .ism-lp .ism-tr .ism-card>div[style*="margin-top:10px"]{margin-top:6px!important}
+html.ism-wait .inner-main-content{opacity:0}.inner-main-content{transition:opacity .2s}
