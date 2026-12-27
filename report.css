@@ -136,3 +136,26 @@ body.ism-mr-on #market-report .col-md-6 p{margin:6px auto 0;max-width:620px}
 .ism-mr-rep .thumbnailImageContainer,.ism-mr-rep .thumbnailImageContainer>div{width:120px!important;height:84px!important;overflow:hidden;border-radius:10px}
 .ism-mr-rep .thumbnailImage{width:100%!important;height:100%!important}
 .ism-mr-rep .ism-mr-hs{padding-left:0!important}.ism-mr-rep .ism-mr-hs>*{padding-left:0!important}
+/* v1.5 search results: readable heading, compact list rows */
+html.ism-sr .content-title h5,html.ism-sr .content-title h5.white,html.ism-sr .content-title h5 *{color:#1C1B1F!important}
+html.ism-sr .content-title h5{font-family:"Instrument Serif",Georgia,serif!important;font-weight:400!important;font-size:30px!important;line-height:1.15!important;margin:8px 0!important}
+html.ism-sr .content-title h5 strong{font-weight:400!important}
+html.ism-sr .content-title .content-btn-col a.ism-sr-mr{background:#B53229!important;border:1.5px solid #B53229!important;color:#fff!important;border-radius:999px!important;font:600 14px "DM Sans",system-ui,sans-serif!important;text-transform:none!important;padding:10px 18px!important}
+html.ism-sr .content-title .content-btn-col a.ism-sr-mr:hover{background:#962820!important}
+html.ism-sr .content-title .ism-sr-save{background:transparent!important;border:1.5px solid #1C1B1F!important;color:#1C1B1F!important;border-radius:999px!important;font:600 14px "DM Sans",system-ui,sans-serif!important;text-transform:none!important;padding:10px 18px!important}
+html.ism-sr .content-title .ism-sr-save i{color:#B53229!important}
+html.ism-sr .listing-row{height:auto!important;min-height:0!important;margin-bottom:14px!important;border:1px solid #E8DDD0!important;border-radius:14px!important;overflow:hidden!important;background:#fff!important}
+html.ism-sr .listing-row-inner{display:flex!important;align-items:stretch!important;height:auto!important;min-height:0!important}
+html.ism-sr .listing-row-image{flex:0 0 280px!important;width:280px!important;height:190px!important;min-height:0!important;background-size:cover!important;background-position:center!important;position:relative!important;float:none!important}
+html.ism-sr .listing-row-content{flex:1 1 auto!important;float:none!important;width:auto!important;height:auto!important;min-height:0!important;padding:16px 20px!important;display:flex!important;flex-direction:column!important;gap:3px!important;font-family:"DM Sans",system-ui,sans-serif!important}
+html.ism-sr .listing-row-content>h3,html.ism-sr .listing-row-attributes{display:none!important}
+html.ism-sr .listing-row-content>h4{order:0;margin:0!important;font:600 26px/1.15 "DM Sans",system-ui,sans-serif!important;color:#1C1B1F!important;background:none!important}
+html.ism-sr .ism-sr-sum{order:1;display:flex;flex-direction:column;gap:3px}
+html.ism-sr .ism-sr-type{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#072A85}
+html.ism-sr .ism-sr-addr{font-size:16px;color:#1C1B1F}
+html.ism-sr .ism-sr-facts{font-size:14.5px;color:#5B5550}
+html.ism-sr .list-card-disclosure{order:2;padding:0!important;width:auto!important;font-size:12px!important;color:#5B5550!important}
+html.ism-sr .ism-sr-hide{display:none!important}
+html.ism-sr .ism-sr-go{order:3;margin-top:auto;align-self:flex-start;font:600 14px "DM Sans",system-ui,sans-serif;color:#B53229!important;text-decoration:none!important}
+html.ism-sr .ism-sr-go:hover{text-decoration:underline!important}
+@media(max-width:640px){html.ism-sr .listing-row-inner{flex-direction:column!important}html.ism-sr .listing-row-image{flex:none!important;width:100%!important;height:200px!important}}
