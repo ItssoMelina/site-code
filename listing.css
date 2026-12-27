@@ -124,3 +124,9 @@ body.ism-fv .ism-flyer{display:block;margin:76px auto 40px;box-shadow:0 10px 40p
 .ism-tm{margin-top:8px;font-size:9.5px;color:#8A837C;line-height:1.35}
 .ism-flyer .ism-bul{min-width:16px;height:16px;border-radius:8px;font-size:9.5px;padding:0 4px;margin-right:2px;-webkit-print-color-adjust:exact;print-color-adjust:exact}
 .ism-flyer .fl-tr{display:flex;align-items:center;gap:3px;margin-top:4px}
+/* v1.5: explore nearby */
+.ism-explore{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px 32px;font-size:14.5px;margin-top:6px}
+.ism-explore a{display:block;padding:5px 0;color:#1C1B1F;text-decoration:underline;text-underline-offset:3px;text-decoration-color:#C9BFB2}
+.ism-explore a:hover{text-decoration-color:#1C1B1F}
+.ism-ex-t{font-weight:700;font-size:15px;margin-bottom:4px}
+#ism-s-explore{border-top:1px solid #E4DCCF;padding-top:28px}
