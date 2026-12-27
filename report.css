@@ -72,3 +72,14 @@ html.ism-kvhide body.modal-open{overflow:auto!important;padding-right:0!importan
 .ism-mr-pk{gap:6px 5px}.ism-mr-pk>span{width:100%}.ism-mr-pk em{font-size:11.5px}
 .ism-mr-pk .ez-radio{position:absolute!important;width:1px!important;height:1px!important;overflow:hidden!important;opacity:0!important;background:none!important}
 .ism-mr-pk .ez-radio.ez-selected+b{background:var(--k);color:#fff}
+
+/* v1.3: centered market report search */
+body.ism-mr-on .content-title .row>[class*=col-]{flex:0 0 100%;max-width:100%;text-align:center}
+body.ism-mr-on .content-title h1{text-align:center;width:100%}
+body.ism-mr-on #market-report .row{justify-content:center}
+body.ism-mr-on #market-report .row>.col-md-6{float:none!important;flex:0 0 100%;width:100%!important;max-width:680px!important;margin:0 auto!important;text-align:center}
+body.ism-mr-on #area-search-form label{display:block;text-align:center}
+body.ism-mr-on #area-search,body.ism-mr-on #area-search-form .tt-hint{font-weight:700!important;text-align:left}
+body.ism-mr-on #area-search-form .twitter-typeahead{width:100%}
+body.ism-mr-on #market-report .col-md-6 p{margin:6px auto 0;max-width:620px}
+#ism-mr-qrelo{margin:10px auto 34px}
