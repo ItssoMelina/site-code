@@ -159,3 +159,9 @@ html.ism-sr .ism-sr-hide{display:none!important}
 html.ism-sr .ism-sr-go{order:3;margin-top:auto;align-self:flex-start;font:600 14px "DM Sans",system-ui,sans-serif;color:#B53229!important;text-decoration:none!important}
 html.ism-sr .ism-sr-go:hover{text-decoration:underline!important}
 @media(max-width:640px){html.ism-sr .listing-row-inner{flex-direction:column!important}html.ism-sr .listing-row-image{flex:none!important;width:100%!important;height:200px!important}}
+/* v1.6 map view heading (BoldTrail uses a plain div there, still in white) */
+html.ism-sr .content-title :is(h1,h2,h3,h4,h5,h6,div,span,strong,p,small,label):not(.btn):not(.btn *){color:#1C1B1F!important}
+html.ism-sr .map-listing-results-summary .results-count{font-weight:400!important}
+html.ism-sr .map-listing-results-summary div:has(>.results-count){font-family:"Instrument Serif",Georgia,serif!important;font-size:28px!important;line-height:1.15!important}
+html.ism-sr .map-listing-results-summary div:has(>.results-count) strong{font-weight:400!important}
+html.ism-sr .content-title .map-results-disclaimer{font-family:"DM Sans",system-ui,sans-serif!important;font-size:13px!important;color:#5B5550!important;margin-top:4px!important}
