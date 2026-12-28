@@ -84,7 +84,7 @@ html.ism-wait .inner-main-content{opacity:0}.inner-main-content{transition:opaci
 .ism-srow b{display:block;font-size:14px}.ism-srow small{display:block;font-size:11.5px;color:#8A837C}
 .ism-toast{position:fixed;left:50%;bottom:90px;transform:translateX(-50%);background:#1C1B1F;color:#fff;padding:10px 16px;border-radius:999px;font:600 14px 'DM Sans',sans-serif;z-index:100001}
 .ism-flyer{display:none}
-.ism-flyer{box-sizing:border-box;width:7.7in;height:10.2in;overflow:hidden;background:#fff;color:#1C1B1F;font-family:'DM Sans',sans-serif;font-size:12.5px;line-height:1.45;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.ism-flyer{box-sizing:border-box;width:8.5in;height:11in;padding:0.4in;overflow:hidden;background:#fff;color:#1C1B1F;font-family:'DM Sans',sans-serif;font-size:12.5px;line-height:1.45;-webkit-print-color-adjust:exact;print-color-adjust:exact}
 .ism-flyer *{box-sizing:border-box}
 .ism-flyer a{color:inherit;text-decoration:underline}
 .ism-flyer .sf{font-family:'Instrument Serif',serif;font-weight:400}
@@ -108,13 +108,13 @@ html.ism-wait .inner-main-content{opacity:0}.inner-main-content{transition:opaci
 .fl-me{width:60px;height:60px;border-radius:50%;object-fit:cover;flex:none;background:#B53229;display:flex;align-items:center;justify-content:center;font:400 24px 'Instrument Serif',serif}
 .fl-qr{text-align:center;flex:none;text-decoration:none!important;color:#fff!important}.fl-qr img{width:76px!important;height:76px!important;background:#fff;border-radius:8px;padding:5px;object-fit:contain}.fl-qr span{display:block;font-size:9px;margin-top:4px;opacity:.85;line-height:1.3}
 .fl-foot{padding-top:7px;font-size:7.5px;line-height:1.4;color:#6B655F}.fl-foot b{color:#1C1B1F}.fl-foot div+div{margin-top:3px}
-@media print{@page{size:letter;margin:0.4in}html,body{background:#fff!important;margin:0!important;padding:0!important}body.ism-lp-on>*:not(.ism-flyer){display:none!important}body.ism-lp-on .ism-flyer{display:block!important;margin:0!important}}
+@media print{@page{size:letter;margin:0}html,body{background:#fff!important;margin:0!important;padding:0!important;width:8.5in!important}body.ism-lp-on>*:not(.ism-flyer){display:none!important}body.ism-lp-on .ism-flyer{display:block!important;margin:0 auto!important;box-shadow:none!important;outline:0!important;padding:0.4in!important;zoom:1!important}}
 body.ism-fv{background:#E9E3DA!important}
 body.ism-fv>*:not(.ism-flyer):not(.ism-fvbar):not(.ism-share):not(.ism-toast){display:none!important}
-body.ism-fv .ism-flyer{display:block;margin:76px auto 40px;box-shadow:0 10px 40px #0002;padding:0;outline:0.4in solid #fff}
+body.ism-fv .ism-flyer{display:block;margin:76px auto 40px;box-shadow:0 10px 40px #0002}
 .ism-fvbar{position:fixed;top:0;left:0;right:0;z-index:9999;background:#fff;border-bottom:1px solid #E4DCCF;display:flex;align-items:center;gap:10px;padding:12px 16px;font:600 14px 'DM Sans',sans-serif}
 .ism-fvbar a{color:#072A85;text-decoration:none}.ism-fvbar button{border:1px solid #D9CFC3;background:#fff;border-radius:999px;padding:9px 14px;font:600 14px 'DM Sans',sans-serif;cursor:pointer}.ism-fvbar .pri{background:#B53229;border-color:#B53229;color:#fff}
-@media(max-width:820px){body.ism-fv .ism-flyer{zoom:calc(100vw / 9.2in)}}
+@media(max-width:860px){body.ism-fv .ism-flyer{zoom:calc(100vw / 9in)}}
 .ism-flyer{--k:#072A85;--d:#982251;--p:#B53229;--b:#EBC4B8;--i:#1C1B1F;--c:#F5EFE6;--st:#DCD5CF}
 .ism-flyer img.fl-me,.ism-flyer .fl-me{width:60px!important;height:60px!important;border-radius:50%;object-fit:cover;flex:none}
 .fl-tiles>div[style*="--st"]{border:1px solid #C9C0B8}
@@ -130,3 +130,11 @@ body.ism-fv .ism-flyer{display:block;margin:76px auto 40px;box-shadow:0 10px 40p
 .ism-explore a:hover{text-decoration-color:#1C1B1F}
 .ism-ex-t{font-weight:700;font-size:15px;margin-bottom:4px}
 #ism-s-explore{border-top:1px solid #E4DCCF;padding-top:28px}
+
+/* flyer v6: photos stay inside their box */
+.ism-flyer .fl-body{grid-template-rows:minmax(0,1fr);overflow:hidden}
+.ism-flyer .fl-ph{height:100%;grid-template-rows:repeat(2,minmax(0,1fr))}
+.ism-flyer .fl-ph>div{min-height:0}
+.ism-flyer .fl-ph img{height:100%!important}
+.ism-flyer .fl-so div{position:relative;padding-left:12px;margin-top:4px}
+.ism-flyer .fl-so div:before{content:"";position:absolute;left:0;top:.55em;width:6px;height:6px;border-radius:50%;background:#B53229}
