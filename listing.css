@@ -138,3 +138,4 @@ body.ism-fv .ism-flyer{display:block;margin:76px auto 40px;box-shadow:0 10px 40p
 .ism-flyer .fl-ph img{height:100%!important}
 .ism-flyer .fl-so div{position:relative;padding-left:12px;margin-top:4px}
 .ism-flyer .fl-so div:before{content:"";position:absolute;left:0;top:.55em;width:6px;height:6px;border-radius:50%;background:#B53229}
+.ism-flyer .fl-scl{font-size:10px;color:#5B5550;margin-top:6px}.ism-flyer .fl-scl b{color:#1C1B1F;font-weight:700}
