@@ -143,3 +143,15 @@ body.ism-fv .ism-flyer{display:flex;margin:76px auto 40px;box-shadow:0 10px 40px
 
 /* fine print sits at the bottom of the page */
 .ism-flyer{flex-direction:column}.ism-flyer>*{flex:none}.ism-flyer .fl-foot{margin-top:auto}
+/* homes on the property */
+.ism-homes{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:12px}
+.ism-home{background:#F5EFE6;border-radius:14px;padding:14px 16px;display:flex;flex-direction:column;gap:3px}
+.ism-home .n{font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#072A85}
+.ism-home b{font-family:"Instrument Serif",serif;font-weight:400;font-size:22px;line-height:1.1}
+.ism-home .r{font-size:15px;font-weight:600}.ism-home .nt{font-size:12px;color:#8A837C}
+/* investment snapshot */
+.ism-om{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:10px}
+.ism-om>div{border:1px solid #E4DCCF;border-radius:12px;padding:10px 14px;display:flex;flex-direction:column;gap:2px}
+.ism-om span{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#5B5550}.ism-om b{font-size:17px}
+.ism-om-cta{margin-top:14px;background:#072A85;color:#fff;border-radius:14px;padding:16px 18px;display:flex;gap:16px;align-items:center;flex-wrap:wrap;font-size:14px;line-height:1.5}
+.ism-om-cta>div{flex:1 1 280px}.ism-om-cta .ism-btn{flex:0 1 auto;width:auto;background:#B53229;color:#fff!important}
