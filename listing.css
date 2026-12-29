@@ -194,3 +194,11 @@ body.ism-fv .ism-flyer{display:flex;margin:76px auto 40px;box-shadow:0 10px 40px
 .ism-farm .ism-ic.big{width:34px;height:34px;margin-bottom:2px}
 .ism-farm b{font-size:14px}
 .ism-farm span{font-size:12px;color:#5B5550;line-height:1.35}
+/* investment snapshot: updates and notes */
+.ism-om-up{margin-top:14px}
+.ism-om-up ul{margin:6px 0 0;padding-left:18px;columns:2;font-size:14px}
+.ism-om-notes{display:grid;gap:10px;margin-top:14px}
+.ism-om-notes>div{display:flex;gap:12px;background:#FFF7E6;border:1px solid #F0DDB0;border-radius:14px;padding:12px 14px}
+.ism-om-notes .ic{font-size:22px;line-height:1}
+.ism-om-notes b{font-size:14px}
+.ism-om-notes p{margin:3px 0 0;font-size:13px;line-height:1.45;color:#3A3438}
