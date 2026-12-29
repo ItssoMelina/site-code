@@ -202,3 +202,11 @@ body.ism-fv .ism-flyer{display:flex;margin:76px auto 40px;box-shadow:0 10px 40px
 .ism-om-notes .ic{font-size:22px;line-height:1}
 .ism-om-notes b{font-size:14px}
 .ism-om-notes p{margin:3px 0 0;font-size:13px;line-height:1.45;color:#3A3438}
+/* building facts */
+.ism-bfacts{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;margin:14px 0 4px}
+.ism-bfacts:empty{display:none}
+.ism-bfacts>div{background:#F5EFE6;border-radius:12px;padding:10px 12px;display:flex;flex-direction:column;gap:2px}
+.ism-bfacts span{font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#5B5550}
+.ism-bfacts b{font-size:15px}
+.ism-bsrc{margin:12px 0 0;font-size:12px;color:#8A837C}
+.ism-bsrc a{color:var(--k);font-weight:700;text-decoration:underline}
