@@ -155,3 +155,18 @@ body.ism-fv .ism-flyer{display:flex;margin:76px auto 40px;box-shadow:0 10px 40px
 .ism-om span{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#5B5550}.ism-om b{font-size:17px}
 .ism-om-cta{margin-top:14px;background:#072A85;color:#fff;border-radius:14px;padding:16px 18px;display:flex;gap:16px;align-items:center;flex-wrap:wrap;font-size:14px;line-height:1.5}
 .ism-om-cta>div{flex:1 1 280px}.ism-om-cta .ism-btn{flex:0 1 auto;width:auto;background:#B53229;color:#fff!important}
+/* Melina's icon kit */
+.ism-ic{width:22px;height:22px;object-fit:contain;flex:none;display:inline-block;vertical-align:middle}
+.ism-chip .ism-ic{margin:-3px 0 -3px -4px}
+.ism-amen .ism-ic.big{width:30px;height:30px}
+.ism-home .ism-ic.home{width:40px;height:40px;margin-bottom:4px}
+.ism-flyer .fl-chip .ism-ic{width:13px;height:13px;margin:-2px 3px 0 -2px}
+.ism-flyer .fl-so div.ic{padding-left:0;display:flex;align-items:center;gap:5px}.ism-flyer .fl-so div.ic:before{display:none}
+.ism-flyer .fl-so .ism-ic{width:15px;height:15px}
+/* pool season dates + pool days */
+.ism-pseason{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+.ism-pseason>div{border:1px solid #E4DCCF;border-radius:12px;padding:10px 14px;display:flex;flex-direction:column;gap:2px;background:#fff}
+.ism-pseason span{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#5B5550}.ism-pseason b{font-size:15px}
+.ism-pdays{margin-top:10px;font-size:14px;line-height:1.5;display:flex;flex-direction:column;gap:4px}
+.ism-pnote{margin:6px 0 0!important;font-size:12px!important;color:#8A837C!important}
+@media(max-width:560px){.ism-pseason{grid-template-columns:1fr}}
