@@ -210,3 +210,8 @@ body.ism-fv .ism-flyer{display:flex;margin:76px auto 40px;box-shadow:0 10px 40px
 .ism-bfacts b{font-size:15px}
 .ism-bsrc{margin:12px 0 0;font-size:12px;color:#8A837C}
 .ism-bsrc a{color:var(--k);font-weight:700;text-decoration:underline}
+/* only-at-this-house: packed puzzle, cards sized to content */
+.ism-only{grid-auto-rows:4px;grid-auto-flow:row dense;align-items:start}
+.ism-only>.ism-card{align-self:start}
+.ism-only .pk-cols{display:grid;grid-template-columns:1fr 1fr;gap:6px 22px;align-items:start}
+@media (max-width:640px){.ism-only .pk-cols{grid-template-columns:1fr}}
