@@ -187,3 +187,4 @@ body.ism-fv .ism-flyer{display:flex;margin:76px auto 40px;box-shadow:0 10px 40px
 .ism-flyer .fl-chip .ism-ic{width:14px!important;height:14px!important;margin:0!important;display:inline-block!important}
 .ism-flyer .fl-so .ism-ic{width:15px!important;height:15px!important;display:inline-block!important}
 .ism-more summary{display:inline-block;padding:10px 16px;border:1.5px solid var(--k);border-radius:999px}
+.ism-flyer .fl-body{height:3.35in!important}
